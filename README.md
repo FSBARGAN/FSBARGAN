@@ -61,22 +61,6 @@ An AI personal fitness and health coach app that generates customized workout an
 
 <sub>The source code is private.</sub>
 
-### 🩸 HEMOCERA
-*A new era of understanding health data.* A health-tech platform that helps patients understand their laboratory results and track their history across different labs. I designed and built it end to end. Currently in testing ahead of launch.
-
-- **Three portals**: patients, lab specialists and admins
-- **Frontend**: Next.js app deployed on Vercel
-- **Backend**: Supabase (PostgreSQL with Row-Level Security, Edge Functions, migrations)
-- **Infrastructure**: Cloudflare for DNS and CDN
-- **Agentic development**: built with a team of three specialized Claude Code agents that I designed and orchestrate:
-  - **Frontend engineer**: owns the web app, its pages and components
-  - **Backend engineer**: owns the database, security policies, functions and their tests
-  - **Security auditor**: read-only agent that reviews and audits the codebase, and never edits it
-
-**Stack:** Next.js · Supabase · PostgreSQL · Vercel · Cloudflare
-
-<sub>The source code is private. Website coming soon.</sub>
-
 ---
 
 ## 🎓 Education
