@@ -40,7 +40,7 @@
 ### 🤖 AI
 - Building AI agents from scratch: tool use, function calling and multi-agent design
 - Agentic software development: designing and orchestrating specialized Claude Code agents
-- LangChain, OpenAI API, LLM applications, RAG
+- LangChain, OpenAI API, LLM applications
 - SDAIA LLMs Practitioner certification
 
 ---
@@ -52,7 +52,7 @@
 | [Threat-Watch](https://github.com/FSBARGAN/Threat-Watch) | Monitors public Telegram channels for attacks and leaks mentioning tracked organizations, feeding a Power BI dashboard | Python, Telethon, spaCy, GitHub Actions |
 | [multi-agent-assistant](https://github.com/FSBARGAN/multi-agent-assistant) | Coordinator agent that delegates to specialist agents (files, database, conversions) and chains their results | Python, LangChain, OpenAI, SQLite |
 | [Project-Management](https://github.com/FSBARGAN/Project-Management) | Plan tasks, assign resources and calculate project costs | Flutter, Firebase |
-| [Quran](https://github.com/FSBARGAN/Quran) | X bot that posts two Quran pages daily | Python, GitHub Actions, DigitalOcean |
+| [Quran](https://github.com/FSBARGAN/Quran) | X bot that posts two Quran pages daily, completing a full Khatmah of the entire Quran | Python, GitHub Actions, DigitalOcean |
 
 ### 🏋️ FitMate
 An AI personal fitness and health coach app that generates customized workout and meal plans from each user's information. Built as a team for my Software Engineering graduation project at King Saud University, following Scrum.
