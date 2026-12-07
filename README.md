@@ -40,7 +40,7 @@
 ### 🤖 AI
 - Building AI agents from scratch: tool use, function calling and multi-agent design
 - Agentic software development: designing and orchestrating specialized Claude Code agents
-- OpenAI API, LLM applications, RAG
+- LangChain, OpenAI API, LLM applications, RAG
 - SDAIA LLMs Practitioner certification
 
 ---
@@ -49,8 +49,8 @@
 
 | Project | Description | Stack |
 |---|---|---|
-| [Threat-Watch](https://github.com/FSBARGAN/Threat-Watch) | Automated threat-intelligence monitoring | Python |
-| [multi-agent-assistant](https://github.com/FSBARGAN/multi-agent-assistant) | AI agent built from scratch to explore how agents use tools and work together | Python, OpenAI API |
+| [Threat-Watch](https://github.com/FSBARGAN/Threat-Watch) | Monitors public Telegram channels for attacks and leaks mentioning tracked organizations, feeding a Power BI dashboard | Python, Telethon, spaCy, GitHub Actions |
+| [multi-agent-assistant](https://github.com/FSBARGAN/multi-agent-assistant) | Coordinator agent that delegates to specialist agents (files, database, conversions) and chains their results | Python, LangChain, OpenAI, SQLite |
 | [Project-Management](https://github.com/FSBARGAN/Project-Management) | Plan tasks, assign resources and calculate project costs | Flutter, Firebase |
 | [Quran](https://github.com/FSBARGAN/Quran) | X bot that posts two Quran pages daily | Python, GitHub Actions, DigitalOcean |
 
